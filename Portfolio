@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Muhammad Umar | Web Developer & Creative Coder</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', sans-serif; }
+    body { background: #0b0f19; color: #f1f5f9; line-height: 1.6; padding: 20px; }
+    .container { max-width: 850px; margin: 0 auto; }
+    header { text-align: center; padding: 50px 20px; background: linear-gradient(135deg, #1e293b, #0f172a); border-radius: 16px; border: 1px solid #334155; margin-bottom: 30px; }
+    h1 { font-size: 2.2rem; color: #38bdf8; margin-bottom: 10px; }
+    .tagline { color: #94a3b8; font-size: 1.1rem; margin-bottom: 20px; }
+    .btn { display: inline-block; padding: 12px 24px; background: #00e676; color: #000; text-decoration: none; border-radius: 8px; font-weight: bold; margin: 5px; }
+    .btn-outline { background: transparent; border: 2px solid #38bdf8; color: #38bdf8; }
+    h2 { font-size: 1.5rem; margin: 30px 0 15px; border-left: 4px solid #38bdf8; padding-left: 12px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+    .card { background: #1e293b; padding: 20px; border-radius: 12px; border: 1px solid #334155; }
+    .card h3 { color: #38bdf8; margin-bottom: 8px; }
+    .card p { color: #cbd5e1; font-size: 0.95rem; margin-bottom: 15px; }
+    .badge { display: inline-block; background: #0f172a; color: #38bdf8; padding: 4px 10px; border-radius: 20px; font-size: 0.8rem; margin: 3px; border: 1px solid #334155; }
+    footer { text-align: center; margin-top: 50px; color: #64748b; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Muhammad Umar</h1>
+      <p class="tagline">Frontend Web Developer • Interactive Web Apps • AI-Assisted Prototyping</p>
+      <a href="mailto:alvimuhammadumar@gmail.com" class="btn">Hire Me (Email)</a>
+      <a href="https://github.com" target="_blank" class="btn btn-outline">GitHub Profile</a>
+    </header>
+
+    <h2>My Services</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Business Landing Pages</h3>
+        <p>Fast, mobile-friendly websites for local businesses, startups, and personal brands—hosted with zero monthly server fees.</p>
+      </div>
+      <div class="card">
+        <h3>Interactive Web Tools</h3>
+        <p>Custom calculators, audio/visual web apps, and interactive HTML5/JavaScript prototypes built rapidly.</p>
+      </div>
+    </div>
+
+    <h2>Featured Projects</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>SonicBrush: Voice-to-Art</h3>
+        <p>A live browser-based generative art studio that turns voice and music into digital paintings using Web Audio API & Canvas.</p>
+        <a href="https://github.io" target="_blank" class="btn" style="padding: 8px 16px; font-size: 0.9rem;">Live Demo</a>
+      </div>
+      <div class="card">
+        <h3>Your Next Project</h3>
+        <p>Add your second project here—such as a restaurant menu site, gym landing page, or digital business card.</p>
+        <span class="badge">Coming Soon</span>
+      </div>
+    </div>
+
+    <h2>Skills & Tools</h2>
+    <div class="card">
+      <span class="badge">HTML5</span>
+      <span class="badge">CSS3</span>
+      <span class="badge">JavaScript</span>
+      <span class="badge">Web Audio API</span>
+      <span class="badge">HTML5 Canvas</span>
+      <span class="badge">GitHub Pages</span>
+      <span class="badge">Responsive Design</span>
+    </div>
+
+    <footer>
+      <p>© 2026 Muhammad Umar • Built & Hosted on GitHub Pages</p>
+    </footer>
+  </div>
+</body>
+</html>
